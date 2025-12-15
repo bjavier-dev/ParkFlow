@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: url("assets/background.png") no-repeat center center;
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  backdrop-filter: blur(3px);
+}
+
+.login-box {
+  width: 420px;
+  background: linear-gradient(135deg, #0d1b2a, #1b263b, #1e3d63);
+  padding: 40px 35px;
+  border-radius: 15px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+  .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+  }
+
+  .car-logo {
+    width: 40px;
+    height: auto;
+    margin-right: 10px;
+  }
+}
+
+.logo h2 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h3 {
+  margin-top: 10px;
+  font-size: 22px;
+}
+
+.small-text {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #d1d1d1;
+}
+
+.admin-text {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+form input {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.loginbtn {
+  display: block; 
+  width: 100%;
+  margin-top: 20px; 
+  text-decoration: none;
+  color: white;
+  padding: 8px 18px;
+  border: 2px solid white;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.loginbtn:hover {
+  background: white;
+  color: #0f2747;
+}

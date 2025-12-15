@@ -1,0 +1,114 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+  background: #0f2747;
+}
+
+.top-bar {
+  width: 100%;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #0f2747, #123a63);
+  color: white;
+  box-sizing: border-box;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.car-logo {
+  width: 45px;
+  margin-right: 10px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.center-title {
+  font-size: 26px;
+  font-weight: bold;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: white;
+  padding: 8px 18px;
+  border: 2px solid white;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.nav-btn:hover {
+  background: white;
+  color: #0f2747;
+}
+
+.container {
+  width: 95%;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.backlog-table-container {
+  overflow-x: auto;
+}
+
+#transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+#transaction-table th,
+#transaction-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+#transaction-table th {
+  background-color: #123a63;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+#transaction-table tbody tr:nth-child(even) {
+  background-color: #f3f3f3;
+}
+
+#transaction-table tbody tr:hover {
+  background-color: #ffe8a7;
+}
+
+@media (max-width: 1200px) {
+  .backlog-table-container {
+    overflow-x: scroll;
+  }
+  #transaction-table {
+    min-width: 900px;
+  }
+}

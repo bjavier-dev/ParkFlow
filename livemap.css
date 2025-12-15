@@ -1,0 +1,129 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+  background: #0f2747;
+}
+
+.top-bar {
+  width: 100%;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #0f2747, #123a63);
+  color: white;
+  box-sizing: border-box;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.car-logo {
+  width: 45px;
+  margin-right: 10px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.center-title {
+  font-size: 26px;
+  font-weight: bold;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: white;
+  padding: 8px 18px;
+  border: 2px solid white;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.nav-btn:hover {
+  background: white;
+  color: #0f2747;
+}
+
+.map-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 70px);
+  margin-top: 10px;
+}
+
+.parking-lot {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* New CSS for Parking Slots Overlay (Customer View) */
+.parking-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 12fr);
+    padding: 50px; 
+    position: absolute;
+    top: 70px;
+    width: 60%;
+    height: auto;
+    gap: 20px 700px;
+}
+
+.park-slot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white;
+    transition: background-color 0.2s;
+}
+
+.park-slot.available {
+    background-color: rgba(56, 176, 0, 0);
+    border: 15px solid #38b00000;
+}
+
+.park-slot.selected {
+    background-color: rgba(255, 186, 8, 0.8); 
+    border: 15px solid #ffba08;
+    color: #0f2747;
+}
+
+.park-slot.taken {
+    background-color: rgba(231, 111, 81, 0.8);
+    border: 15px solid #e76f51;
+}
+
+.car-on-slot {
+    display: none; 
+    position: absolute;
+    width: 80%; 
+    height: auto;
+    z-index: 2;
+}

@@ -1,0 +1,93 @@
+body {
+  padding: 0;
+  height: 100vh;
+  background-image: url("assets/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  backdrop-filter: blur(3px);
+}
+
+.logo-text-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  margin-right: 15px;
+}
+
+.parkflow-text {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.login-container {
+  text-align: center;
+  background: linear-gradient(135deg, #0d1b2a, #1b263b, #1e3d63);
+  padding: 200px 180px;
+  border-radius: 30px;
+  color: white;
+  width: 300px;
+  max-width: 90vw;
+}
+
+.welcome-text {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.login-as-text {
+  margin-bottom: 50px;
+  font-size: 16px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: white;
+  padding: 8px 18px;
+  border: 2px solid white;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: 500;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.nav-btn:hover {
+  background: white;
+  color: #0f2747;
+}
+
+.login-button {
+  padding: 10px 25px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.login-button:hover {
+  background: white;
+  color: #000;
+}

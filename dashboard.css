@@ -1,0 +1,209 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+  background: #0f2747;
+}
+
+.top-bar {
+  width: 100%;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to right, #0f2747, #123a63);
+  color: white;
+  box-sizing: border-box;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.car-logo {
+  width: 45px;
+  margin-right: 10px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.back-btn {
+  text-decoration: none;
+  color: white;
+  padding: 8px 18px;
+  border: 2px solid white;
+  border-radius: 20px;
+  font-size: 18px;
+  transition: 0.2s;
+  white-space: nowrap;
+}
+
+.back-btn:hover {
+  background: white;
+  color: #0f2747;
+}
+
+.container {
+  width: 90%;
+  height: 820px;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.card {
+  width: 20px;
+  height: 100px;
+  background: #b8e3ff;
+  padding: 18px;
+  border-radius: 20px;
+  text-align: center;
+  flex: 1 1 260px;
+  max-width: none;
+  box-sizing: border-box;
+}
+
+.card.large {
+  margin-top: 30px;
+  margin-left: 30px;
+  margin-right: 30px;
+  height: 600px;
+}
+
+.card.medium {
+  margin-top: 30px;
+  margin-right: 30px;
+  height: 300px;
+}
+
+.title-monthly-earning {
+  margin-top: 200px;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.title-daily-earning {
+  margin-top: 90px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.title-monthly-transaction {
+  margin-top: 90px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.value-monthly-earning {
+  font-size: 50px;
+  margin-top: 30px;
+  font-weight: bold;
+}
+
+.value-daily-earning {
+  font-size: 40px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.value-monthly-transaction {
+  font-size: 40px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.circle-section {
+  width: 100%;
+  text-align: center;
+  margin-top: -350px;
+  margin-left: 570px;
+}
+
+.slots-label {
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: -30px;
+}
+
+.circle {
+  width: 300px;
+  height: 300px;
+  border-radius: 200%;
+  border: 15px solid;
+  display: inline-block;
+  margin: 30px 120px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.circle.green {
+  border-color: #2eb82e;
+}
+
+.circle.orange {
+  border-color: #ff9900;
+}
+
+.circle.red {
+  border-color: #e76f51;
+}
+
+.circle-value {
+  font-size: 60px;
+  margin-top: 95px;
+  font-weight: bold;
+  color: #0f2747;
+}
+
+.circle-label {
+  position: absolute;
+  bottom: -70px;
+  width: 100%;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #0f2747;
+  margin-left: -130px;
+}
+
+@media (max-width: 900px) {
+  .value {
+    font-size: 28px;
+  }
+  .card.large {
+    height: auto;
+    padding-bottom: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .circle {
+    width: 120px;
+    height: 120px;
+    border-width: 8px;
+  }
+
+  .circle-value {
+    font-size: 28px;
+  }
+
+  .circle-label {
+    font-size: 14px;
+  }
+}
